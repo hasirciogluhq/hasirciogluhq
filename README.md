@@ -23,7 +23,7 @@ My work sits in three places: Kubernetes infrastructure, payment systems, and di
 | --- | --- | --- | --- |
 | [**Deweloper Cloud**](https://deweloper.cloud) | Founder, lead engineer | Cloud platform on Kubernetes: automated deploys, scaling, monitoring | Go, Kubernetes, PostgreSQL, Redis |
 | [**HsrcPay**](https://hsrcpay.com) | Founder, backend lead | Payment gateway for Turkish merchants with real-time processing and fraud detection | Go, PostgreSQL, Redis, Kubernetes |
-| [**Ficksa**](leaved) | Founder, backend | E-commerce platform with real-time inventory and automated order processing | Go, PostgreSQL, Redis, Next.js |
+| [**Ficksa**] | Founder, backend | E-commerce platform with real-time inventory and automated order processing | Go, PostgreSQL, Redis, Next.js |
 | [**AnonimSor**](https://anonimsor.com) | Founder, full-stack | Anonymous Q&A with real-time messaging and built-in moderation | Next.js, TypeScript, PostgreSQL, WebSocket |
 
 ## Stack
