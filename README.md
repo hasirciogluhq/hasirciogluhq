@@ -5,7 +5,7 @@ I build backend systems and infrastructure in Go, and I run them in production.
 
 My work sits in three places: Kubernetes infrastructure, payment systems, and distributed backends. I have been writing software since 2018 and running my own products since 2024.
 
-[hasirciogluhq.com](https://hasirciogluhq.com) · [LinkedIn](https://www.linkedin.com/in/hasircioglu) · [X](https://x.com/hasirciogluhq) · [mustafa@hasirciogluhq.com](mailto:mustafa@hasirciogluhq.com)
+[hasircioglu.dev](https://hasircioglu.dev/) · [LinkedIn](https://www.linkedin.com/in/hasircioglu) · [X](https://x.com/hasirciogluhq) · [mustafa@hasirciogluhq.com](mailto:mustafa@hasirciogluhq.com)
 
 ---
 
