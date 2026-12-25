@@ -41,9 +41,9 @@ My work sits in three places: Kubernetes infrastructure, payment systems, and di
 
 ## Writing
 
-- [Building a Payment Gateway: Technical Deep Dive](https://hasirciogluhq.com/blog/building-payment-gateway)
-- [5 Kubernetes Lessons I Learned the Hard Way](https://hasirciogluhq.com/blog/kubernetes-production-lessons)
-- [Developer Philosophy: Craft Over Speed](https://hasirciogluhq.com/blog/developer-philosophy)
+- [Building a Payment Gateway: Technical Deep Dive](https://hasircioglu.dev/blog/building-payment-gateway)
+- [5 Kubernetes Lessons I Learned the Hard Way](https://hasircioglu.dev/blog/kubernetes-production-lessons)
+- [Developer Philosophy: Craft Over Speed](https://hasircioglu.dev/blog/developer-philosophy)
 
 ## Contact
 
